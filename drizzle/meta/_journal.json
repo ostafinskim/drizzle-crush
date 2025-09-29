@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1734310337393,
+      "tag": "0000_colorful_darwin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1734664236918,
+      "tag": "0001_lively_wildside",
+      "breakpoints": true
+    }
+  ]
+}
